@@ -1,1 +1,3 @@
-Rishika Mathur 
+
+I am Rishika Mathur. I am a second-year MS (Computer Science)student with Data Science as a concentration. In India, I earned a bachelor's degree in Computer Science.  I used to work for a startup as a software developer. Java, SQL, Mobile Application Development, and Cloud Computing are some of the technologies that I am interested in. In my spare time, I enjoy painting and taking walks.
+Immediately after completing the master's program, I want to work with one of the companies that are at the forefront of technology with the ability to find innovative solutions to the changing needs of society.
