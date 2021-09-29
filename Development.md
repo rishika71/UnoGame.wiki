@@ -22,7 +22,7 @@ Cards are displayed in the horizontal list. Players can scroll to see more cards
 4. CircleImageView
 5. Navigation
 
-**Features **
+**Features**
 
 1. Authentication (Login, Register, Reset password).
 2. Registration includes User's First name, Last name, Gender, Email, City, Password, Profile pic(Avatar).
